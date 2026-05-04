@@ -1,0 +1,149 @@
+{
+  "id": "petstore-env-template",
+  "name": "Petstore Environment",
+  "values": [
+    {
+      "key": "petId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "petName",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "petStatus",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "categoryId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "categoryName",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "tagId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "tagName",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "photoUrl",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "createdPetId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "orderId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "orderPetId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "orderQuantity",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "orderShipDate",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "orderStatus",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "createdOrderId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "userId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "username",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "firstName",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "lastName",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "email",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "password",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "phone",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "sessionToken",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "info": {
+    "name": "Petstore Environment",
+    "description": "Environment template for PROJECT_1 Petstore API collection. All values are populated dynamically by pre-request scripts \u2014 no manual setup needed."
+  }
+}

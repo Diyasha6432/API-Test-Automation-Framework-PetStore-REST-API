@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Newman output
+newman/
+
+# Env files with secrets (use the template in environment/ instead)
+*.env
+.env
